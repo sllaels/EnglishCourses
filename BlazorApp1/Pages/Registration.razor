@@ -1,0 +1,98 @@
+﻿@page "/register"
+@inject BlazorApp1.Services.UserService UserService
+@inject NavigationManager Nav
+@using BlazorApp1.Models
+
+<div class="container d-flex justify-content-center align-items-center vh-100">
+    <div class="card shadow-lg p-4" style="width: 450px;">
+        <h3 class="text-center mb-4">Регистрация</h3>
+
+        <EditForm Model="_model" OnValidSubmit="HandleRegister">
+            <DataAnnotationsValidator />
+            <ValidationSummary />
+            <div class="mb-3">
+                <label class="form-label">Имя</label>
+                <InputText class="form-control"
+                           @bind-Value="_model.Name"
+                           placeholder="Ваше имя" />
+                 <ValidationMessage For="@(() => _model.Name)" />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Email</label>
+                <InputText class="form-control"
+                           @bind-Value="_model.Email"
+                           placeholder="example@mail.com" />
+                <ValidationMessage For="@(() => _model.Email)" />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Телефон</label>
+                <InputText class="form-control"
+                           @bind-Value="_model.PhoneNumber"
+                           placeholder="+375..." />
+                <ValidationMessage For="@(() => _model.PhoneNumber)" />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Пароль</label>
+                <InputText class="form-control"
+                           type="password"
+                           @bind-Value="_model.Password"
+                           placeholder="Минимум 6 символов" />
+                <ValidationMessage For="@(() => _model.Password)" />
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Подтверждение пароля</label>
+                <InputText class="form-control"
+                           type="password"
+                           @bind-Value="_model.ConfirmPassword"
+                           placeholder="Повторите пароль" />
+                <ValidationMessage For="@(() => _model.ConfirmPassword)" />
+            </div>
+
+            @if (!string.IsNullOrEmpty(_error))
+            {
+                <div class="alert alert-danger text-center">
+                    @_error
+                </div>
+            }
+
+            <button type="submit" class="btn btn-success w-100" @onclick="HandleRegister">
+                Зарегистрироваться
+            </button>
+        </EditForm>
+
+        <div class="text-center mt-3">
+            <a href="/login">Уже есть аккаунт? Войти</a>
+        </div>
+    </div>
+</div>
+
+@code {
+    private ForRegistration _model = new();
+    private string? _error;
+
+    private async Task HandleRegister()
+    {
+        _error = null;
+
+        try
+        {
+            var success = await UserService.Register(_model);
+            if (success)
+            {
+                Nav.NavigateTo("/login");
+            }
+            else
+            {
+                _error = "Ошибка регистрации. Возможно, пользователь с таким email уже существует.";
+            }
+        }
+        catch (Exception ex)
+        {
+            _error = $"Ошибка подключения: {ex.Message}";
+        }
+    }
+}
+}

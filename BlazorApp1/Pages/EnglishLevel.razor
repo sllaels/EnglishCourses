@@ -1,0 +1,148 @@
+﻿@page "/EnglishLevel"
+
+<div class="hero">
+    <div class="hero-left">
+        <h1>
+            Определите<br />
+            свой уровень<br />
+            английского
+        </h1>
+
+        <div class="badges">
+            <span class="badge">от 5 минут</span>
+            <span class="badge">точность до 95%</span>
+        </div>
+
+        <p class="description">
+            Пройдите тест и узнайте, как хорошо вы читаете,
+            пишете, говорите на английском и понимаете его на слух
+        </p>
+
+        <button class="primary-btn">
+            Определить свой уровень
+        </button>
+
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-number">98 763</div>
+                <div class="stat-text">человека уже узнали<br />свой уровень</div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-number">112</div>
+                <div class="stat-text">человек проходят тест<br />прямо сейчас</div>
+            </div>
+        </div>
+
+        <br/>
+        <h2>
+            Как мы определяем<br /> ваш уровень
+        </h2>
+        
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-number">Подбираем задания, которые вам по силам</div>
+             
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-number">Уровень сложности постепенно повышается</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="hero-right">
+        <img src="images/engl.png" alt="Illustration" />
+    </div>
+  
+</div>
+<style>
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 100px;
+    background: #ffffff;
+    min-height: 100vh;
+}
+
+.hero-left {
+    max-width: 520px;
+}
+
+.hero-left h1 {
+    font-size: 56px;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 24px;
+}
+
+.badges {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.badge {
+    padding: 6px 14px;
+    border-radius: 20px;
+    border: 1px solid #dbeafe;
+    color: #2563eb;
+    font-size: 14px;
+    background: #eff6ff;
+}
+
+.description {
+    font-size: 18px;
+    color: #6b7280;
+    margin-bottom: 32px;
+}
+
+.primary-btn {
+    background: #3b82f6;
+    color: white;
+    font-size: 18px;
+    padding: 16px 32px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.primary-btn:hover {
+    background: #2563eb;
+}
+
+.stats {
+    display: flex;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.stat-card {
+    background: #f9fafb;
+    padding: 20px 24px;
+    border-radius: 16px;
+    min-width: 220px;
+}
+
+.stat-number {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.stat-text {
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.hero-right img {
+    max-width: 420px;
+    width: 100%;
+}
+
+</style>
+@code {
+
+}

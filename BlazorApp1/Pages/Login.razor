@@ -1,0 +1,66 @@
+﻿@page "/login"
+@using BlazorApp1.Models
+@inject BlazorApp1.Services.UserService UserService
+@inject NavigationManager Nav
+
+<div class="container d-flex justify-content-center align-items-center vh-100">
+    <div class="card shadow-lg p-4" style="width: 400px;">
+        <h3 class="text-center mb-4">Вход в аккаунт</h3>
+
+        <EditForm Model="_model" OnValidSubmit="HandleLogin">
+            <DataAnnotationsValidator />
+
+            <div class="mb-3">
+                <label class="form-label">Email</label>
+                <InputText class="form-control"
+                           @bind-Value="_model.Email"
+                           placeholder="example@mail.com" />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Пароль</label>
+                <InputText class="form-control"
+                           type="password"
+                           @bind-Value="_model.Password"
+                           placeholder="Введите пароль" />
+            </div>
+
+            <div class="form-check mb-3">
+                <InputCheckbox class="form-check-input"
+                               @bind-Value="_model.RememberMe" />
+                <label class="form-check-label">
+                    Запомнить меня
+                </label>
+            </div>
+
+            @if (!string.IsNullOrEmpty(_error))
+            {
+                <div class="alert alert-danger text-center">
+                    @_error
+                </div>
+            }
+
+            <button type="submit" class="btn btn-primary w-100">
+                Войти
+            </button>
+        </EditForm>
+
+        <div class="text-center mt-3">
+            <a href="/register">Нет аккаунта? Зарегистрироваться</a>
+        </div>
+    </div>
+</div>
+
+@code {
+    private ForLogin _model = new();
+    private string? _error;
+
+    private async Task HandleLogin()
+    {
+        // var success = await UserService.Login(_model);
+        // if (success)
+        //     Nav.NavigateTo("/");
+        // else
+        //     _error = "Неверный email или пароль";
+    }
+}

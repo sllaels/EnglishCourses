@@ -1,0 +1,4 @@
+D:\3 курс 1 сем\с#\EnglishCourse\DAL\obj\Debug\net8.0\DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\3 курс 1 сем\с#\EnglishCourse\DAL\obj\Debug\net8.0\DAL.AssemblyInfoInputs.cache
+D:\3 курс 1 сем\с#\EnglishCourse\DAL\obj\Debug\net8.0\DAL.AssemblyInfo.cs
+D:\3 курс 1 сем\с#\EnglishCourse\DAL\obj\Debug\net8.0\DAL.csproj.CoreCompileInputs.cache

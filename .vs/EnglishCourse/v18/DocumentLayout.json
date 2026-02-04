@@ -1,0 +1,1103 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8B4232BB-33C5-4BCC-AA6B-9FAF79ED9F32}|BlazorApp1\\BlazorApp1.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\blazorapp1\\pages\\registration.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8B4232BB-33C5-4BCC-AA6B-9FAF79ED9F32}|BlazorApp1\\BlazorApp1.csproj|solutionrelative:blazorapp1\\pages\\registration.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B4232BB-33C5-4BCC-AA6B-9FAF79ED9F32}|BlazorApp1\\BlazorApp1.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\blazorapp1\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B4232BB-33C5-4BCC-AA6B-9FAF79ED9F32}|BlazorApp1\\BlazorApp1.csproj|solutionrelative:blazorapp1\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A083A6-5C5F-4025-96D7-3CC0B762B0CF}|EnglishCourse\\EnglishCourse.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\englishcourse\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3A083A6-5C5F-4025-96D7-3CC0B762B0CF}|EnglishCourse\\EnglishCourse.csproj|solutionrelative:englishcourse\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A083A6-5C5F-4025-96D7-3CC0B762B0CF}|EnglishCourse\\EnglishCourse.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\englishcourse\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3A083A6-5C5F-4025-96D7-3CC0B762B0CF}|EnglishCourse\\EnglishCourse.csproj|solutionrelative:englishcourse\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B4232BB-33C5-4BCC-AA6B-9FAF79ED9F32}|BlazorApp1\\BlazorApp1.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\blazorapp1\\pages\\login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8B4232BB-33C5-4BCC-AA6B-9FAF79ED9F32}|BlazorApp1\\BlazorApp1.csproj|solutionrelative:blazorapp1\\pages\\login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A083A6-5C5F-4025-96D7-3CC0B762B0CF}|EnglishCourse\\EnglishCourse.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\englishcourse\\englishcourse.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{D3A083A6-5C5F-4025-96D7-3CC0B762B0CF}|EnglishCourse\\EnglishCourse.csproj|solutionrelative:englishcourse\\englishcourse.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B4232BB-33C5-4BCC-AA6B-9FAF79ED9F32}|BlazorApp1\\BlazorApp1.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\blazorapp1\\models\\forregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B4232BB-33C5-4BCC-AA6B-9FAF79ED9F32}|BlazorApp1\\BlazorApp1.csproj|solutionrelative:blazorapp1\\models\\forregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A083A6-5C5F-4025-96D7-3CC0B762B0CF}|EnglishCourse\\EnglishCourse.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\englishcourse\\contracts\\forregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3A083A6-5C5F-4025-96D7-3CC0B762B0CF}|EnglishCourse\\EnglishCourse.csproj|solutionrelative:englishcourse\\contracts\\forregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B4232BB-33C5-4BCC-AA6B-9FAF79ED9F32}|BlazorApp1\\BlazorApp1.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\blazorapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B4232BB-33C5-4BCC-AA6B-9FAF79ED9F32}|BlazorApp1\\BlazorApp1.csproj|solutionrelative:blazorapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB3F2353-0C19-4871-9784-C31D6EBEAE7C}|BLL\\BLL.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\bll\\di\\depinj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB3F2353-0C19-4871-9784-C31D6EBEAE7C}|BLL\\BLL.csproj|solutionrelative:bll\\di\\depinj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\dal\\di\\di.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|solutionrelative:dal\\di\\di.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\dal\\unitofworkclass\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|solutionrelative:dal\\unitofworkclass\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\dal\\ef\\contextclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|solutionrelative:dal\\ef\\contextclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A083A6-5C5F-4025-96D7-3CC0B762B0CF}|EnglishCourse\\EnglishCourse.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\englishcourse\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D3A083A6-5C5F-4025-96D7-3CC0B762B0CF}|EnglishCourse\\EnglishCourse.csproj|solutionrelative:englishcourse\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A083A6-5C5F-4025-96D7-3CC0B762B0CF}|EnglishCourse\\EnglishCourse.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\englishcourse\\event\\userregisteredevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3A083A6-5C5F-4025-96D7-3CC0B762B0CF}|EnglishCourse\\EnglishCourse.csproj|solutionrelative:englishcourse\\event\\userregisteredevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B4232BB-33C5-4BCC-AA6B-9FAF79ED9F32}|BlazorApp1\\BlazorApp1.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\blazorapp1\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8B4232BB-33C5-4BCC-AA6B-9FAF79ED9F32}|BlazorApp1\\BlazorApp1.csproj|solutionrelative:blazorapp1\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B4232BB-33C5-4BCC-AA6B-9FAF79ED9F32}|BlazorApp1\\BlazorApp1.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\blazorapp1\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8B4232BB-33C5-4BCC-AA6B-9FAF79ED9F32}|BlazorApp1\\BlazorApp1.csproj|solutionrelative:blazorapp1\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B4232BB-33C5-4BCC-AA6B-9FAF79ED9F32}|BlazorApp1\\BlazorApp1.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\blazorapp1\\models\\forlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B4232BB-33C5-4BCC-AA6B-9FAF79ED9F32}|BlazorApp1\\BlazorApp1.csproj|solutionrelative:blazorapp1\\models\\forlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A083A6-5C5F-4025-96D7-3CC0B762B0CF}|EnglishCourse\\EnglishCourse.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\englishcourse\\event\\sendnotificationhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3A083A6-5C5F-4025-96D7-3CC0B762B0CF}|EnglishCourse\\EnglishCourse.csproj|solutionrelative:englishcourse\\event\\sendnotificationhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A083A6-5C5F-4025-96D7-3CC0B762B0CF}|EnglishCourse\\EnglishCourse.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\englishcourse\\identity\\identitycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3A083A6-5C5F-4025-96D7-3CC0B762B0CF}|EnglishCourse\\EnglishCourse.csproj|solutionrelative:englishcourse\\identity\\identitycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A083A6-5C5F-4025-96D7-3CC0B762B0CF}|EnglishCourse\\EnglishCourse.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\englishcourse\\event\\givetrailelessonhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3A083A6-5C5F-4025-96D7-3CC0B762B0CF}|EnglishCourse\\EnglishCourse.csproj|solutionrelative:englishcourse\\event\\givetrailelessonhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A083A6-5C5F-4025-96D7-3CC0B762B0CF}|EnglishCourse\\EnglishCourse.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\englishcourse\\identity\\entity\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3A083A6-5C5F-4025-96D7-3CC0B762B0CF}|EnglishCourse\\EnglishCourse.csproj|solutionrelative:englishcourse\\identity\\entity\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A083A6-5C5F-4025-96D7-3CC0B762B0CF}|EnglishCourse\\EnglishCourse.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\englishcourse\\englishcourse.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D3A083A6-5C5F-4025-96D7-3CC0B762B0CF}|EnglishCourse\\EnglishCourse.csproj|solutionrelative:englishcourse\\englishcourse.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A083A6-5C5F-4025-96D7-3CC0B762B0CF}|EnglishCourse\\EnglishCourse.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\englishcourse\\contracts\\forlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3A083A6-5C5F-4025-96D7-3CC0B762B0CF}|EnglishCourse\\EnglishCourse.csproj|solutionrelative:englishcourse\\contracts\\forlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A083A6-5C5F-4025-96D7-3CC0B762B0CF}|EnglishCourse\\EnglishCourse.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\englishcourse\\identity\\entity\\userbonus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3A083A6-5C5F-4025-96D7-3CC0B762B0CF}|EnglishCourse\\EnglishCourse.csproj|solutionrelative:englishcourse\\identity\\entity\\userbonus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A083A6-5C5F-4025-96D7-3CC0B762B0CF}|EnglishCourse\\EnglishCourse.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\englishcourse\\identity\\factory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3A083A6-5C5F-4025-96D7-3CC0B762B0CF}|EnglishCourse\\EnglishCourse.csproj|solutionrelative:englishcourse\\identity\\factory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B4232BB-33C5-4BCC-AA6B-9FAF79ED9F32}|BlazorApp1\\BlazorApp1.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\blazorapp1\\pages\\courses.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8B4232BB-33C5-4BCC-AA6B-9FAF79ED9F32}|BlazorApp1\\BlazorApp1.csproj|solutionrelative:blazorapp1\\pages\\courses.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B4232BB-33C5-4BCC-AA6B-9FAF79ED9F32}|BlazorApp1\\BlazorApp1.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\blazorapp1\\pages\\englishlevel.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8B4232BB-33C5-4BCC-AA6B-9FAF79ED9F32}|BlazorApp1\\BlazorApp1.csproj|solutionrelative:blazorapp1\\pages\\englishlevel.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB3F2353-0C19-4871-9784-C31D6EBEAE7C}|BLL\\BLL.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\bll\\interfaces\\icoursesirvice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB3F2353-0C19-4871-9784-C31D6EBEAE7C}|BLL\\BLL.csproj|solutionrelative:bll\\interfaces\\icoursesirvice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB3F2353-0C19-4871-9784-C31D6EBEAE7C}|BLL\\BLL.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\bll\\services\\courseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB3F2353-0C19-4871-9784-C31D6EBEAE7C}|BLL\\BLL.csproj|solutionrelative:bll\\services\\courseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB3F2353-0C19-4871-9784-C31D6EBEAE7C}|BLL\\BLL.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\bll\\dto\\paymentresalt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB3F2353-0C19-4871-9784-C31D6EBEAE7C}|BLL\\BLL.csproj|solutionrelative:bll\\dto\\paymentresalt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\dal\\repositoryclasses\\repositoryclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|solutionrelative:dal\\repositoryclasses\\repositoryclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\dal\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|solutionrelative:dal\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\dal\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|solutionrelative:dal\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\dal\\entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|solutionrelative:dal\\entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\dal\\entities\\cost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|solutionrelative:dal\\entities\\cost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\dal\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|solutionrelative:dal\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\dal\\entities\\groupstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|solutionrelative:dal\\entities\\groupstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\dal\\entities\\studygroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|solutionrelative:dal\\entities\\studygroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB3F2353-0C19-4871-9784-C31D6EBEAE7C}|BLL\\BLL.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\bll\\dto\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB3F2353-0C19-4871-9784-C31D6EBEAE7C}|BLL\\BLL.csproj|solutionrelative:bll\\dto\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB3F2353-0C19-4871-9784-C31D6EBEAE7C}|BLL\\BLL.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\bll\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB3F2353-0C19-4871-9784-C31D6EBEAE7C}|BLL\\BLL.csproj|solutionrelative:bll\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB3F2353-0C19-4871-9784-C31D6EBEAE7C}|BLL\\BLL.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\bll\\mapping\\automapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB3F2353-0C19-4871-9784-C31D6EBEAE7C}|BLL\\BLL.csproj|solutionrelative:bll\\mapping\\automapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B4232BB-33C5-4BCC-AA6B-9FAF79ED9F32}|BlazorApp1\\BlazorApp1.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\blazorapp1\\wwwroot\\css\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{8B4232BB-33C5-4BCC-AA6B-9FAF79ED9F32}|BlazorApp1\\BlazorApp1.csproj|solutionrelative:blazorapp1\\wwwroot\\css\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B4232BB-33C5-4BCC-AA6B-9FAF79ED9F32}|BlazorApp1\\BlazorApp1.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\blazorapp1\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8B4232BB-33C5-4BCC-AA6B-9FAF79ED9F32}|BlazorApp1\\BlazorApp1.csproj|solutionrelative:blazorapp1\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B4232BB-33C5-4BCC-AA6B-9FAF79ED9F32}|BlazorApp1\\BlazorApp1.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\blazorapp1\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8B4232BB-33C5-4BCC-AA6B-9FAF79ED9F32}|BlazorApp1\\BlazorApp1.csproj|solutionrelative:blazorapp1\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B4232BB-33C5-4BCC-AA6B-9FAF79ED9F32}|BlazorApp1\\BlazorApp1.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\blazorapp1\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8B4232BB-33C5-4BCC-AA6B-9FAF79ED9F32}|BlazorApp1\\BlazorApp1.csproj|solutionrelative:blazorapp1\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B4232BB-33C5-4BCC-AA6B-9FAF79ED9F32}|BlazorApp1\\BlazorApp1.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\blazorapp1\\pages\\notfound.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8B4232BB-33C5-4BCC-AA6B-9FAF79ED9F32}|BlazorApp1\\BlazorApp1.csproj|solutionrelative:blazorapp1\\pages\\notfound.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B4232BB-33C5-4BCC-AA6B-9FAF79ED9F32}|BlazorApp1\\BlazorApp1.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\blazorapp1\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8B4232BB-33C5-4BCC-AA6B-9FAF79ED9F32}|BlazorApp1\\BlazorApp1.csproj|solutionrelative:blazorapp1\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B4232BB-33C5-4BCC-AA6B-9FAF79ED9F32}|BlazorApp1\\BlazorApp1.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\blazorapp1\\pages\\weather.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8B4232BB-33C5-4BCC-AA6B-9FAF79ED9F32}|BlazorApp1\\BlazorApp1.csproj|solutionrelative:blazorapp1\\pages\\weather.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B4232BB-33C5-4BCC-AA6B-9FAF79ED9F32}|BlazorApp1\\BlazorApp1.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\blazorapp1\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8B4232BB-33C5-4BCC-AA6B-9FAF79ED9F32}|BlazorApp1\\BlazorApp1.csproj|solutionrelative:blazorapp1\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3A083A6-5C5F-4025-96D7-3CC0B762B0CF}|EnglishCourse\\EnglishCourse.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\englishcourse\\identity\\configuration\\rolegonfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3A083A6-5C5F-4025-96D7-3CC0B762B0CF}|EnglishCourse\\EnglishCourse.csproj|solutionrelative:englishcourse\\identity\\configuration\\rolegonfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\dal\\ef\\contextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|solutionrelative:dal\\ef\\contextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\dal\\entities\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|solutionrelative:dal\\entities\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\dal\\dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|solutionrelative:dal\\dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\dal\\entities\\answer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|solutionrelative:dal\\entities\\answer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\dal\\entities\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|solutionrelative:dal\\entities\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\dal\\entities\\homework.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|solutionrelative:dal\\entities\\homework.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\dal\\entities\\homeworksubmission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|solutionrelative:dal\\entities\\homeworksubmission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\dal\\entities\\module.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|solutionrelative:dal\\entities\\module.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\dal\\entities\\progress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|solutionrelative:dal\\entities\\progress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\dal\\entities\\schedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|solutionrelative:dal\\entities\\schedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\dal\\entities\\attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|solutionrelative:dal\\entities\\attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\dal\\entities\\lesson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|solutionrelative:dal\\entities\\lesson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|d:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\englishcourse\\dal\\entities\\leveltest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8EF190-A3CB-4C02-A44A-5C58FB397864}|DAL\\DAL.csproj|solutionrelative:dal\\entities\\leveltest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{4a9b7e51-aa16-11d0-a8c5-00a0c921a4d2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a0c5197d-0ac7-4b63-97cd-8872a789d233}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Registration.razor",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BlazorApp1\\Pages\\Registration.razor",
+              "RelativeDocumentMoniker": "BlazorApp1\\Pages\\Registration.razor",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BlazorApp1\\Pages\\Registration.razor",
+              "RelativeToolTip": "BlazorApp1\\Pages\\Registration.razor",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAEIAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-03T07:59:16.456Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ForRegistration.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BlazorApp1\\Models\\ForRegistration.cs",
+              "RelativeDocumentMoniker": "BlazorApp1\\Models\\ForRegistration.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BlazorApp1\\Models\\ForRegistration.cs",
+              "RelativeToolTip": "BlazorApp1\\Models\\ForRegistration.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAADwvxcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T07:53:01.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BlazorApp1\\Program.cs",
+              "RelativeDocumentMoniker": "BlazorApp1\\Program.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BlazorApp1\\Program.cs",
+              "RelativeToolTip": "BlazorApp1\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T10:26:34.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.razor",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BlazorApp1\\Pages\\Login.razor",
+              "RelativeDocumentMoniker": "BlazorApp1\\Pages\\Login.razor",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BlazorApp1\\Pages\\Login.razor",
+              "RelativeToolTip": "BlazorApp1\\Pages\\Login.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-03T08:01:23.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\EnglishCourse\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "EnglishCourse\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\EnglishCourse\\Controllers\\UserController.cs",
+              "RelativeToolTip": "EnglishCourse\\Controllers\\UserController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAmwCgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T18:25:12.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ForRegistration.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\EnglishCourse\\Contracts\\ForRegistration.cs",
+              "RelativeDocumentMoniker": "EnglishCourse\\Contracts\\ForRegistration.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\EnglishCourse\\Contracts\\ForRegistration.cs",
+              "RelativeToolTip": "EnglishCourse\\Contracts\\ForRegistration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T18:44:47.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BlazorApp1\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "BlazorApp1\\Services\\UserService.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BlazorApp1\\Services\\UserService.cs",
+              "RelativeToolTip": "BlazorApp1\\Services\\UserService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA1wBoAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T07:53:34.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\EnglishCourse\\Program.cs",
+              "RelativeDocumentMoniker": "EnglishCourse\\Program.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\EnglishCourse\\Program.cs",
+              "RelativeToolTip": "EnglishCourse\\Program.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAYwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T09:54:43.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EnglishCourse.http",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\EnglishCourse\\EnglishCourse.http",
+              "RelativeDocumentMoniker": "EnglishCourse\\EnglishCourse.http",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\EnglishCourse\\EnglishCourse.http",
+              "RelativeToolTip": "EnglishCourse\\EnglishCourse.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-02-03T10:06:03.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BlazorApp1\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "BlazorApp1\\Layout\\NavMenu.razor",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BlazorApp1\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "BlazorApp1\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-17T12:53:53.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\UnitOfWorkClass\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "DAL\\UnitOfWorkClass\\UnitOfWork.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\UnitOfWorkClass\\UnitOfWork.cs",
+              "RelativeToolTip": "DAL\\UnitOfWorkClass\\UnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T16:53:44.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DI.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\DI\\DI.cs",
+              "RelativeDocumentMoniker": "DAL\\DI\\DI.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\DI\\DI.cs",
+              "RelativeToolTip": "DAL\\DI\\DI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T12:49:42.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DepInj.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BLL\\DI\\DepInj.cs",
+              "RelativeDocumentMoniker": "BLL\\DI\\DepInj.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BLL\\DI\\DepInj.cs",
+              "RelativeToolTip": "BLL\\DI\\DepInj.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T12:45:58.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\EnglishCourse\\appsettings.json",
+              "RelativeDocumentMoniker": "EnglishCourse\\appsettings.json",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\EnglishCourse\\appsettings.json",
+              "RelativeToolTip": "EnglishCourse\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-16T15:12:10.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BlazorApp1\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "BlazorApp1\\Layout\\MainLayout.razor",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BlazorApp1\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "BlazorApp1\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-17T12:53:39.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ContextClass.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\EF\\ContextClass.cs",
+              "RelativeDocumentMoniker": "DAL\\EF\\ContextClass.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\EF\\ContextClass.cs",
+              "RelativeToolTip": "DAL\\EF\\ContextClass.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T12:58:31.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UserRegisteredEvent.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\EnglishCourse\\Event\\UserRegisteredEvent.cs",
+              "RelativeDocumentMoniker": "EnglishCourse\\Event\\UserRegisteredEvent.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\EnglishCourse\\Event\\UserRegisteredEvent.cs",
+              "RelativeToolTip": "EnglishCourse\\Event\\UserRegisteredEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T19:11:20.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ForLogin.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BlazorApp1\\Models\\ForLogin.cs",
+              "RelativeDocumentMoniker": "BlazorApp1\\Models\\ForLogin.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BlazorApp1\\Models\\ForLogin.cs",
+              "RelativeToolTip": "BlazorApp1\\Models\\ForLogin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T07:52:20.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "GiveTraileLessonHandler.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\EnglishCourse\\Event\\GiveTraileLessonHandler.cs",
+              "RelativeDocumentMoniker": "EnglishCourse\\Event\\GiveTraileLessonHandler.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\EnglishCourse\\Event\\GiveTraileLessonHandler.cs",
+              "RelativeToolTip": "EnglishCourse\\Event\\GiveTraileLessonHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T19:33:29.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Notification.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\EnglishCourse\\Identity\\Entity\\Notification.cs",
+              "RelativeDocumentMoniker": "EnglishCourse\\Identity\\Entity\\Notification.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\EnglishCourse\\Identity\\Entity\\Notification.cs",
+              "RelativeToolTip": "EnglishCourse\\Identity\\Entity\\Notification.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAywAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T19:44:21.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SendNotificationHandler.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\EnglishCourse\\Event\\SendNotificationHandler.cs",
+              "RelativeDocumentMoniker": "EnglishCourse\\Event\\SendNotificationHandler.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\EnglishCourse\\Event\\SendNotificationHandler.cs",
+              "RelativeToolTip": "EnglishCourse\\Event\\SendNotificationHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T19:50:05.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IdentityContext.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\EnglishCourse\\Identity\\IdentityContext.cs",
+              "RelativeDocumentMoniker": "EnglishCourse\\Identity\\IdentityContext.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\EnglishCourse\\Identity\\IdentityContext.cs",
+              "RelativeToolTip": "EnglishCourse\\Identity\\IdentityContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T09:42:52.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ForLogin.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\EnglishCourse\\Contracts\\ForLogin.cs",
+              "RelativeDocumentMoniker": "EnglishCourse\\Contracts\\ForLogin.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\EnglishCourse\\Contracts\\ForLogin.cs",
+              "RelativeToolTip": "EnglishCourse\\Contracts\\ForLogin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T18:30:29.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "UserBonus.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\EnglishCourse\\Identity\\Entity\\UserBonus.cs",
+              "RelativeDocumentMoniker": "EnglishCourse\\Identity\\Entity\\UserBonus.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\EnglishCourse\\Identity\\Entity\\UserBonus.cs",
+              "RelativeToolTip": "EnglishCourse\\Identity\\Entity\\UserBonus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T18:17:21.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Courses.razor",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BlazorApp1\\Pages\\Courses.razor",
+              "RelativeDocumentMoniker": "BlazorApp1\\Pages\\Courses.razor",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BlazorApp1\\Pages\\Courses.razor",
+              "RelativeToolTip": "BlazorApp1\\Pages\\Courses.razor",
+              "ViewState": "AgIAADwAAAAAAAAAAAAowF4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T17:47:16.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "EnglishCourse.csproj",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\EnglishCourse\\EnglishCourse.csproj",
+              "RelativeDocumentMoniker": "EnglishCourse\\EnglishCourse.csproj",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\EnglishCourse\\EnglishCourse.csproj",
+              "RelativeToolTip": "EnglishCourse\\EnglishCourse.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-16T15:09:26.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "EnglishLevel.razor",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BlazorApp1\\Pages\\EnglishLevel.razor",
+              "RelativeDocumentMoniker": "BlazorApp1\\Pages\\EnglishLevel.razor",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BlazorApp1\\Pages\\EnglishLevel.razor",
+              "RelativeToolTip": "BlazorApp1\\Pages\\EnglishLevel.razor",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwCQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T18:45:17.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\Interfaces\\IRepository.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "DAL\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T15:37:02.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Factory.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\EnglishCourse\\Identity\\Factory.cs",
+              "RelativeDocumentMoniker": "EnglishCourse\\Identity\\Factory.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\EnglishCourse\\Identity\\Factory.cs",
+              "RelativeToolTip": "EnglishCourse\\Identity\\Factory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T09:56:36.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "RepositoryClass.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\RepositoryClasses\\RepositoryClass.cs",
+              "RelativeDocumentMoniker": "DAL\\RepositoryClasses\\RepositoryClass.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\RepositoryClasses\\RepositoryClass.cs",
+              "RelativeToolTip": "DAL\\RepositoryClasses\\RepositoryClass.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAIwBcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T15:59:29.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Cost.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\Entities\\Cost.cs",
+              "RelativeDocumentMoniker": "DAL\\Entities\\Cost.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\Entities\\Cost.cs",
+              "RelativeToolTip": "DAL\\Entities\\Cost.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T11:43:38.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Course.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\Entities\\Course.cs",
+              "RelativeDocumentMoniker": "DAL\\Entities\\Course.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\Entities\\Course.cs",
+              "RelativeToolTip": "DAL\\Entities\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T10:47:39.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CourseService.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BLL\\Services\\CourseService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\CourseService.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BLL\\Services\\CourseService.cs",
+              "RelativeToolTip": "BLL\\Services\\CourseService.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAUwDYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T10:35:08.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "DAL\\Entities\\User.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\Entities\\User.cs",
+              "RelativeToolTip": "DAL\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T11:32:05.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "PaymentResalt.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BLL\\Dto\\PaymentResalt.cs",
+              "RelativeDocumentMoniker": "BLL\\Dto\\PaymentResalt.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BLL\\Dto\\PaymentResalt.cs",
+              "RelativeToolTip": "BLL\\Dto\\PaymentResalt.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T13:58:54.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ICourseSirvice.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BLL\\Interfaces\\ICourseSirvice.cs",
+              "RelativeDocumentMoniker": "BLL\\Interfaces\\ICourseSirvice.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BLL\\Interfaces\\ICourseSirvice.cs",
+              "RelativeToolTip": "BLL\\Interfaces\\ICourseSirvice.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAkwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T10:36:12.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\Entities\\Payment.cs",
+              "RelativeDocumentMoniker": "DAL\\Entities\\Payment.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\Entities\\Payment.cs",
+              "RelativeToolTip": "DAL\\Entities\\Payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T12:22:23.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "StudyGroup.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\Entities\\StudyGroup.cs",
+              "RelativeDocumentMoniker": "DAL\\Entities\\StudyGroup.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\Entities\\StudyGroup.cs",
+              "RelativeToolTip": "DAL\\Entities\\StudyGroup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T12:15:33.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CourseDto.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BLL\\Dto\\CourseDto.cs",
+              "RelativeDocumentMoniker": "BLL\\Dto\\CourseDto.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BLL\\Dto\\CourseDto.cs",
+              "RelativeToolTip": "BLL\\Dto\\CourseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T10:16:30.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BLL\\Dto\\UserDto.cs",
+              "RelativeDocumentMoniker": "BLL\\Dto\\UserDto.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BLL\\Dto\\UserDto.cs",
+              "RelativeToolTip": "BLL\\Dto\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T10:54:30.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "GroupStudent.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\Entities\\GroupStudent.cs",
+              "RelativeDocumentMoniker": "DAL\\Entities\\GroupStudent.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\Entities\\GroupStudent.cs",
+              "RelativeToolTip": "DAL\\Entities\\GroupStudent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T12:38:41.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "AutoMapping.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BLL\\Mapping\\AutoMapping.cs",
+              "RelativeDocumentMoniker": "BLL\\Mapping\\AutoMapping.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BLL\\Mapping\\AutoMapping.cs",
+              "RelativeToolTip": "BLL\\Mapping\\AutoMapping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T10:18:32.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "App.razor",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BlazorApp1\\App.razor",
+              "RelativeDocumentMoniker": "BlazorApp1\\App.razor",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BlazorApp1\\App.razor",
+              "RelativeToolTip": "BlazorApp1\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-17T12:53:33.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "NotFound.razor",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BlazorApp1\\Pages\\NotFound.razor",
+              "RelativeDocumentMoniker": "BlazorApp1\\Pages\\NotFound.razor",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BlazorApp1\\Pages\\NotFound.razor",
+              "RelativeToolTip": "BlazorApp1\\Pages\\NotFound.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-17T12:53:30.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Counter.razor",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BlazorApp1\\Pages\\Counter.razor",
+              "RelativeDocumentMoniker": "BlazorApp1\\Pages\\Counter.razor",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BlazorApp1\\Pages\\Counter.razor",
+              "RelativeToolTip": "BlazorApp1\\Pages\\Counter.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-17T12:53:14.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Weather.razor",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BlazorApp1\\Pages\\Weather.razor",
+              "RelativeDocumentMoniker": "BlazorApp1\\Pages\\Weather.razor",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BlazorApp1\\Pages\\Weather.razor",
+              "RelativeToolTip": "BlazorApp1\\Pages\\Weather.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-17T12:53:24.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "index.html",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BlazorApp1\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "BlazorApp1\\wwwroot\\index.html",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BlazorApp1\\wwwroot\\index.html",
+              "RelativeToolTip": "BlazorApp1\\wwwroot\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-01-17T12:59:52.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "app.css",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BlazorApp1\\wwwroot\\css\\app.css",
+              "RelativeDocumentMoniker": "BlazorApp1\\wwwroot\\css\\app.css",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BlazorApp1\\wwwroot\\css\\app.css",
+              "RelativeToolTip": "BlazorApp1\\wwwroot\\css\\app.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-17T13:05:09.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Home.razor",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BlazorApp1\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "BlazorApp1\\Pages\\Home.razor",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BlazorApp1\\Pages\\Home.razor",
+              "RelativeToolTip": "BlazorApp1\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-17T12:53:19.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BlazorApp1\\_Imports.razor",
+              "RelativeDocumentMoniker": "BlazorApp1\\_Imports.razor",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\BlazorApp1\\_Imports.razor",
+              "RelativeToolTip": "BlazorApp1\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-17T12:53:15.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "RoleGonfiguration.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\EnglishCourse\\Identity\\Configuration\\RoleGonfiguration.cs",
+              "RelativeDocumentMoniker": "EnglishCourse\\Identity\\Configuration\\RoleGonfiguration.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\EnglishCourse\\Identity\\Configuration\\RoleGonfiguration.cs",
+              "RelativeToolTip": "EnglishCourse\\Identity\\Configuration\\RoleGonfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T11:04:41.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ContextFactory.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\EF\\ContextFactory.cs",
+              "RelativeDocumentMoniker": "DAL\\EF\\ContextFactory.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\EF\\ContextFactory.cs",
+              "RelativeToolTip": "DAL\\EF\\ContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T15:03:22.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "DAL.csproj",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\DAL.csproj",
+              "RelativeDocumentMoniker": "DAL\\DAL.csproj",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\DAL.csproj",
+              "RelativeToolTip": "DAL\\DAL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-16T12:39:08.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Answer.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\Entities\\Answer.cs",
+              "RelativeDocumentMoniker": "DAL\\Entities\\Answer.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\Entities\\Answer.cs",
+              "RelativeToolTip": "DAL\\Entities\\Answer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T11:35:36.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Result.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\Entities\\Result.cs",
+              "RelativeDocumentMoniker": "DAL\\Entities\\Result.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\Entities\\Result.cs",
+              "RelativeToolTip": "DAL\\Entities\\Result.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T11:38:31.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Schedule.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\Entities\\Schedule.cs",
+              "RelativeDocumentMoniker": "DAL\\Entities\\Schedule.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\Entities\\Schedule.cs",
+              "RelativeToolTip": "DAL\\Entities\\Schedule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T11:46:48.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Homework.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\Entities\\Homework.cs",
+              "RelativeDocumentMoniker": "DAL\\Entities\\Homework.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\Entities\\Homework.cs",
+              "RelativeToolTip": "DAL\\Entities\\Homework.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T12:06:59.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Progress.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\Entities\\Progress.cs",
+              "RelativeDocumentMoniker": "DAL\\Entities\\Progress.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\Entities\\Progress.cs",
+              "RelativeToolTip": "DAL\\Entities\\Progress.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T11:55:51.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "Attendance.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\Entities\\Attendance.cs",
+              "RelativeDocumentMoniker": "DAL\\Entities\\Attendance.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\Entities\\Attendance.cs",
+              "RelativeToolTip": "DAL\\Entities\\Attendance.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T11:50:15.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Question.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\Entities\\Question.cs",
+              "RelativeDocumentMoniker": "DAL\\Entities\\Question.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\Entities\\Question.cs",
+              "RelativeToolTip": "DAL\\Entities\\Question.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T11:32:46.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "LevelTest.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\Entities\\LevelTest.cs",
+              "RelativeDocumentMoniker": "DAL\\Entities\\LevelTest.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\Entities\\LevelTest.cs",
+              "RelativeToolTip": "DAL\\Entities\\LevelTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T11:28:11.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "HomeworkSubmission.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\Entities\\HomeworkSubmission.cs",
+              "RelativeDocumentMoniker": "DAL\\Entities\\HomeworkSubmission.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\Entities\\HomeworkSubmission.cs",
+              "RelativeToolTip": "DAL\\Entities\\HomeworkSubmission.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T12:40:44.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Lesson.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\Entities\\Lesson.cs",
+              "RelativeDocumentMoniker": "DAL\\Entities\\Lesson.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\Entities\\Lesson.cs",
+              "RelativeToolTip": "DAL\\Entities\\Lesson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T11:24:05.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Module.cs",
+              "DocumentMoniker": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\Entities\\Module.cs",
+              "RelativeDocumentMoniker": "DAL\\Entities\\Module.cs",
+              "ToolTip": "D:\\3 \u043A\u0443\u0440\u0441 1 \u0441\u0435\u043C\\\u0441#\\EnglishCourse\\DAL\\Entities\\Module.cs",
+              "RelativeToolTip": "DAL\\Entities\\Module.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T11:21:27.383Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 88,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
