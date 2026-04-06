@@ -13,7 +13,8 @@ namespace DAL.DI
         {
             services.AddDbContext<ContextClass>(options => options.UseSqlServer(connectionString));
             services.AddScoped(typeof(IRepository<>),typeof(RepositoryClass<>));
-            services.AddScoped<UnitOfWork>();
+            services.AddScoped<ITestRepository,ClassForTest>();
+            services.AddScoped<IUnitOfWork,UnitOfWork>();
             return services;
         }
     }

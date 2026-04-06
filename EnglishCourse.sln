@@ -17,6 +17,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlazorApp1", "BlazorApp1\Bl
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BLL", "BLL\BLL.csproj", "{BB3F2353-0C19-4871-9784-C31D6EBEAE7C}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DtoForBlazorAndAPI", "DtoForBlazorAndAPI\DtoForBlazorAndAPI.csproj", "{E560203B-E032-43CB-B884-1BA8A2BB705F}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -39,6 +41,10 @@ Global
 		{BB3F2353-0C19-4871-9784-C31D6EBEAE7C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{BB3F2353-0C19-4871-9784-C31D6EBEAE7C}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{BB3F2353-0C19-4871-9784-C31D6EBEAE7C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E560203B-E032-43CB-B884-1BA8A2BB705F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E560203B-E032-43CB-B884-1BA8A2BB705F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E560203B-E032-43CB-B884-1BA8A2BB705F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E560203B-E032-43CB-B884-1BA8A2BB705F}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

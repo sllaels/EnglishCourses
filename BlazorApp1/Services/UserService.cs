@@ -20,23 +20,30 @@ namespace BlazorApp1.Services
             var response= await _httpClient.PostAsJsonAsync("api/User/login",forLogin);
             return response.IsSuccessStatusCode;
         }
-        public async Task<bool> Register(ForRegistration forReg)
+        public async Task<string> Register(ForRegistration forReg)
         {
             try
             {
                 var response = await _httpClient.PostAsJsonAsync("api/User/register", forReg);
               
                 Console.WriteLine(response.StatusCode.ToString());
-                return response.IsSuccessStatusCode;
+                if(!response.IsSuccessStatusCode)  return null;
+                var res = await response.Content.ReadFromJsonAsync<RegistrationResponce>();
+                return res?.UserId;
             }
             catch
             {
-                return false;
+                return null;
             }
         }
         public async Task Logout()
         {
             await _httpClient.PostAsync("api/User/logout", null);
+        }
+        public async Task<List<Notification>> GetNotification(string userId)
+        {
+            return await _httpClient.GetFromJsonAsync<List<Notification>>($"api/User/notification/{userId}");
+            
         }
     }
 }

@@ -22,7 +22,7 @@ namespace EnglishCourse.Event
                 Title= "Бонус за регистрацию ",
                 Messange= "Вам начислен 1 пробный урок",
             };
-        
+           await _context.Notifications.AddAsync(notif);
             await _context.SaveChangesAsync();
         }
     }

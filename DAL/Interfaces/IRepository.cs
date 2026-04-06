@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Linq.Expressions;
 using System.Text;
 
 namespace DAL.Interfaces
@@ -12,5 +13,7 @@ namespace DAL.Interfaces
         Task Delete( T entity);
         Task Update(T entity);
         Task CreateAsync(T entity);
+       Task<T?> GetAsync(Expression<Func<T, bool>> predicate);
+        IQueryable<T> GetAsQueryable();
     }
 }

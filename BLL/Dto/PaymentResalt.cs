@@ -8,5 +8,6 @@ namespace BLL.Dto
     {
         public bool Success {  get; set; }
         public string StudentId {  get; set; }
+      
     }
 }

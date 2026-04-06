@@ -1,5 +1,127 @@
 [
   {
+    "ContainingType": "EnglishCourse.Controllers.CourseController",
+    "Method": "GetAllCourses",
+    "RelativePath": "api/Course/AllCourses",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EnglishCourse.Controllers.CourseController",
+    "Method": "CreatePayment",
+    "RelativePath": "api/Course/CreatePayment",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "DtoForBlazorAndAPI.Dto.DtoForEntryToCourse",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EnglishCourse.Controllers.CourseController",
+    "Method": "EntryToGroupCourse",
+    "RelativePath": "api/Course/EntryToGroupCourse",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "DtoForBlazorAndAPI.Dto.DtoForEntryToCourse",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EnglishCourse.Controllers.CourseController",
+    "Method": "EntryToIndividualCourse",
+    "RelativePath": "api/Course/EntryToIndividualCourse",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "DtoForBlazorAndAPI.Dto.DtoForEntryToCourse",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EnglishCourse.Controllers.CourseController",
+    "Method": "GetCourseShedule",
+    "RelativePath": "api/Course/GetCourseSchedule/{courseId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "courseId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EnglishCourse.Controllers.CourseController",
+    "Method": "GetTeacher",
+    "RelativePath": "api/Course/GetTeacher",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "filter",
+        "Type": "BLL.Dto.TeacherResponceDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EnglishCourse.Controllers.TestController",
+    "Method": "Answer",
+    "RelativePath": "api/Test/answer",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "DtoForBlazorAndAPI.SubmitAnswerDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EnglishCourse.Controllers.TestController",
+    "Method": "GetQuestion",
+    "RelativePath": "api/Test/next",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "DtoForBlazorAndAPI.QuestionDtoshka",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "EnglishCourse.Controllers.UserController",
     "Method": "Login",
     "RelativePath": "api/User/login",
@@ -27,6 +149,22 @@
   },
   {
     "ContainingType": "EnglishCourse.Controllers.UserController",
+    "Method": "SendMassenge",
+    "RelativePath": "api/User/notification{userId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EnglishCourse.Controllers.UserController",
     "Method": "Register",
     "RelativePath": "api/User/register",
     "HttpMethod": "POST",
@@ -36,6 +174,22 @@
       {
         "Name": "registration",
         "Type": "EnglishCourse.Contracts.ForRegistration",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EnglishCourse.Controllers.UserController",
+    "Method": "GetTrial",
+    "RelativePath": "api/User/trial",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "DtoForBlazorAndAPI.Dto.TrialRequest",
         "IsRequired": true
       }
     ],

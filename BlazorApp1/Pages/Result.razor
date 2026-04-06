@@ -1,0 +1,60 @@
+﻿@page "/result"
+@inject NavigationManager Nav
+
+@code {
+    [Parameter][SupplyParameterFromQuery] public int correct { get; set; }
+    private string GetLevel()
+    {
+        switch (correct)
+        {
+            case int n when (n >= 0 && n <= 3):
+                return "A1";
+            case int n when (n >= 4 && n <= 6):
+                return "A2";
+            case int n when (n >= 7 && n <= 10):
+                return "B1";
+            case int n when (n >= 11 && n <= 14):
+                return "B2";
+            case int n when (n >= 15 && n <= 17):
+                return "C1";
+            case int n when (n >= 18 && n <= 20):
+                return "C2";
+            default:
+                return "Unknown";
+        }
+    }
+    private string GetRecommendation()
+    {
+        var level = GetLevel();
+        return level switch
+        {
+            "A1" => "Focus on basic grammar and vocabulary.",
+            "A2" => "Practice everyday conversations and simple texts.",
+            "B1" => "Work on complex sentence structures.",
+            "B2" => "Start reading academic and business materials.",
+            "C1" => "Improve fluency and academic writing.",
+            "C2" => "Maintain native-level proficiency with advanced materials.",
+            _ => "Keep practicing!"
+        };
+    }
+}
+<div class="container mt-5">
+    <div class="card shadow-lg p-5 text-center rounded-4">
+       <h3>Test Completed 🎉</h3>
+
+<p>Correct answers: <b>@correct</b> out of 20</p>
+<p>Your level: <b>@GetLevel()</b></p>
+<p>Recommendation: @GetRecommendation()</p>
+
+        <button class="btn btn-success" @onclick="GoToTest">
+    Try Again
+    </button>
+    </div>
+</div>
+@code
+{
+private void GoToTest()
+{
+    Nav.NavigateTo("/test");
+}
+}

@@ -1,5 +1,5 @@
 ﻿@page "/EnglishLevel"
-
+@inject NavigationManager nav
 <div class="hero">
     <div class="hero-left">
         <h1>
@@ -18,7 +18,7 @@
             пишете, говорите на английском и понимаете его на слух
         </p>
 
-        <button class="primary-btn">
+        <button class="primary-btn" @onclick="StartTest">
             Определить свой уровень
         </button>
 
@@ -144,5 +144,8 @@
 
 </style>
 @code {
-
+    private void StartTest()
+    {
+        nav.NavigateTo("/test");
+    }
 }

@@ -10,7 +10,8 @@ namespace EnglishCourse.Identity
     public class IdentityContext : IdentityDbContext
     {
         public DbSet<UserBonus> UserBonus { get; set; }
-
+        public DbSet<Notification> Notifications { get; set; }
+        public DbSet<TrialLesson> TrialLessons { get; set; }
         public IdentityContext(DbContextOptions options) : base(options)
         {
         }

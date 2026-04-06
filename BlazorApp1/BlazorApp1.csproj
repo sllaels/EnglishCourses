@@ -8,8 +8,23 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Remove="Models\AdaptivTestSes.cs" />
+    <Compile Remove="Models\AnswerDto.cs" />
+    <Compile Remove="Models\QuestionDto.cs" />
+    <Compile Remove="Models\SubmitAnsweDto.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Blazor.LocalStorage" Version="9.0.1" />
+    <PackageReference Include="ch1seL.Blazored.LocalStorage.Concurrent" Version="0.0.4" />
+    <PackageReference Include="Microsoft.AspNetCore.Authorization" Version="10.0.3" />
+    <PackageReference Include="Microsoft.AspNetCore.Components.Authorization" Version="10.0.3" />
     <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly" Version="10.0.2" />
     <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.DevServer" Version="10.0.2" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DtoForBlazorAndAPI\DtoForBlazorAndAPI.csproj" />
   </ItemGroup>
 
 </Project>

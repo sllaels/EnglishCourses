@@ -1,0 +1,143 @@
+﻿<h3>Teacher</h3>
+
+@page "/teacher"
+
+<div class="courses-container">
+    <div class="course-card">
+        <img src="images/it.png" class="course-image" />
+        <h3>Александр Морозов</h3>
+        <p class="price">Преподаватель It-Enlish</p>
+        <p class="desc">
+            Научитесь составлять CV, проходить собеседования,
+            проводить код-ревью и общаться с командой.
+        </p>
+        <a href="#" class="more">Выбрать</a>
+    </div>
+
+    <div class="course-card">
+        <img src="images/business.png" class="course-image" />
+        <h3>Английский для бизнеса и общения</h3>
+        <p class="price">11 083 рублей в месяц</p>
+        <p class="desc">
+            Расширьте словарный запас, научитесь уверенно
+            говорить и вести деловую переписку.
+        </p>
+        <a href="#" class="more">Подробнее</a>
+    </div>
+
+    <div class="course-card">
+        <img src="images/marketing.png" class="course-image" />
+        <h3>Курс для маркетологов</h3>
+        <p class="price">11 083 рублей в месяц</p>
+        <p class="desc">
+            Подготовьтесь к работе в международной компании
+            и общению с клиентами.
+        </p>
+        <a href="#" class="more">Подробнее</a>
+    </div>
+</div>
+<div class="courses-container">
+    <div class="course-card">
+        <img src="images/Eg.png" class="course-image" />
+        <h3>Курс для подготовки к ЕГЭ</h3>
+        <p class="price">7 000 рублей в месяц</p>
+        <p class="desc">
+            Прокачайте английский, чтобы сдать экзамен на высокий балл и поступить в выбранный вуз.
+            Программа разработана с учётом особенностей экзамена и нововведений этого года.
+            На примере основных типов заданий и тем, вы пополните словарный запас, усилите грамматику, навыки аудирования, письменной и устной речи.
+            Курс подготовка к ЕГЭ по английскому языку разработан методистами, отлично знающими  структуру экзамена.
+        </p>
+        <a href="#" class="more">Подробнее</a>
+    </div>
+
+    <div class="course-card">
+        <img src="images/trip.png" class="course-image" />
+        <h3>Английский для путешествий</h3>
+        <p class="price">12 083 рублей в месяц</p>
+        <p class="desc">
+            Подготовка к путешествию займет всего 23 урока!
+            Вы отработаете ситуации, возникающие во время заграничных поездок.
+            Наши педагоги помогут «запастись» полезными фразами и базовыми навыками,
+            чтобы общаться без разговорника и заводить новых друзей.
+
+        </p>
+        <a href="#" class="more">Подробнее</a>
+    </div>
+
+    <div class="course-card">
+        <img src="images/individ.png" class="course-image" />
+        <h3>Индивидуальные курсы английского языка</h3>
+        <p class="price">9 083 рублей в месяц</p>
+        <p class="desc">
+            Индивидуальные курсы английского языка
+            Научитесь свободно говорить и понимать, прокачайте грамматику английского языка и пополните словарный запас
+            на индивидуальных уроках с преподавателем.
+            Мы поможем поставить цель и выбрать подходящий курс.
+            А дальше — вперед, к новым вершинам!
+
+        </p>
+        <a href="#" class="more">Подробнее</a>
+    </div>
+</div>
+
+<style>
+    .courses-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 24px;
+        padding: 40px;
+    }
+
+    .course-card:hover {
+        transform: translateY(-6px);
+        transition: 0.3s;
+    }
+
+    .course-card {
+        background: #fff;
+        border-radius: 20px;
+        padding: 24px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        display: flex;
+        flex-direction: column;
+    }
+
+    .course-image {
+        width: 100%;
+        height: 160px;
+        object-fit: cover;
+        border-radius: 16px;
+        margin-bottom: 16px;
+    }
+
+    h3 {
+        font-size: 20px;
+        margin-bottom: 8px;
+    }
+
+    .price {
+        color: #777;
+        font-size: 14px;
+        margin-bottom: 12px;
+    }
+
+    .desc {
+        flex-grow: 1;
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .more {
+        margin-top: 16px;
+        color: #3b82f6;
+        text-decoration: none;
+        font-weight: 500;
+    }
+
+        .more:hover {
+            text-decoration: underline;
+        }
+</style>
+@code {
+
+}

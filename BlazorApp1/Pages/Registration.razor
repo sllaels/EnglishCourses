@@ -2,7 +2,8 @@
 @inject BlazorApp1.Services.UserService UserService
 @inject NavigationManager Nav
 @using BlazorApp1.Models
-
+@inject HttpClient _http
+@inject Blazored.LocalStorage.ILocalStorageService LocalStorage
 <div class="container d-flex justify-content-center align-items-center vh-100">
     <div class="card shadow-lg p-4" style="width: 450px;">
         <h3 class="text-center mb-4">Регистрация</h3>
@@ -58,7 +59,7 @@
                 </div>
             }
 
-            <button type="submit" class="btn btn-success w-100" @onclick="HandleRegister">
+            <button type="submit" class="btn btn-success w-100">
                 Зарегистрироваться
             </button>
         </EditForm>
@@ -79,10 +80,13 @@
 
         try
         {
-            var success = await UserService.Register(_model);
-            if (success)
+            var response = await _http.PostAsJsonAsync("api/user/register", _model);
+            if (response != null)
             {
                 Nav.NavigateTo("/login");
+                var data = await response.Content.ReadFromJsonAsync<RegistrationResponce>();
+
+                await LocalStorage.SetItemAsync("token", data.Token);
             }
             else
             {

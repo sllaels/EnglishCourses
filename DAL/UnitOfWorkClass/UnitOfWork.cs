@@ -6,7 +6,7 @@ using DAL.EF;
 
 namespace DAL.UnitOfWorkClass
 {
-    public class UnitOfWork
+    public class UnitOfWork: IUnitOfWork
     {
         protected ContextClass _dbContext;
         protected Dictionary<Type, object> _repository=new();

@@ -33,10 +33,7 @@ namespace DAL.Migrations
                     b.Property<bool?>("IsCorrect")
                         .HasColumnType("bit");
 
-                    b.Property<int>("QestionId")
-                        .HasColumnType("int");
-
-                    b.Property<int?>("QuestionId")
+                    b.Property<int>("QuestionId")
                         .HasColumnType("int");
 
                     b.Property<string>("Text")
@@ -104,18 +101,96 @@ namespace DAL.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
-                    b.Property<decimal>("Coast")
+                    b.Property<decimal>("Cost")
                         .HasColumnType("decimal(18,2)");
 
-                    b.Property<string>("TeacherId")
+                    b.Property<string>("Description")
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<string>("Type")
+                    b.Property<string>("ImageUrl")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
                     b.HasKey("Id");
 
                     b.ToTable("Courses");
+                });
+
+            modelBuilder.Entity("DAL.Entities.CourseSchedule", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<DateOnly>("AvailableDate")
+                        .HasColumnType("date");
+
+                    b.Property<int?>("CourseId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("DayType")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Duration")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("TypeOfGroup")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("CourseId");
+
+                    b.ToTable("CourseSchedules");
+                });
+
+            modelBuilder.Entity("DAL.Entities.Enrollment", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<int>("CourseId")
+                        .HasColumnType("int");
+
+                    b.Property<int?>("CourseScheduleId")
+                        .HasColumnType("int");
+
+                    b.Property<DateTime>("PurchaseDate")
+                        .HasColumnType("datetime2");
+
+                    b.Property<DateOnly?>("SelectedDate")
+                        .HasColumnType("date");
+
+                    b.Property<TimeOnly?>("SelectedHour")
+                        .HasColumnType("time");
+
+                    b.Property<string>("SelectedTeacherId")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("StudentId")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<int>("StudyGroupId")
+                        .HasColumnType("int");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("CourseScheduleId");
+
+                    b.HasIndex("StudyGroupId");
+
+                    b.ToTable("Enrollments");
                 });
 
             modelBuilder.Entity("DAL.Entities.GroupStudent", b =>
@@ -223,22 +298,6 @@ namespace DAL.Migrations
                     b.ToTable("Lessons");
                 });
 
-            modelBuilder.Entity("DAL.Entities.LevelTest", b =>
-                {
-                    b.Property<int>("Id")
-                        .ValueGeneratedOnAdd()
-                        .HasColumnType("int");
-
-                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
-
-                    b.Property<string>("Name")
-                        .HasColumnType("nvarchar(max)");
-
-                    b.HasKey("Id");
-
-                    b.ToTable("LevelTests");
-                });
-
             modelBuilder.Entity("DAL.Entities.Module", b =>
                 {
                     b.Property<int>("Id")
@@ -277,16 +336,18 @@ namespace DAL.Migrations
                     b.Property<decimal>("Amount")
                         .HasColumnType("decimal(18,2)");
 
-                    b.Property<DateTime>("DateTime")
-                        .HasColumnType("datetime2");
+                    b.Property<int>("CourseId")
+                        .HasColumnType("int");
 
                     b.Property<string>("StudentId")
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<int>("StudyGroupId")
+                    b.Property<int>("StudyType")
                         .HasColumnType("int");
 
                     b.HasKey("Id");
+
+                    b.HasIndex("CourseId");
 
                     b.ToTable("Payments");
                 });
@@ -326,18 +387,14 @@ namespace DAL.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
-                    b.Property<int>("LevelTestId")
-                        .HasColumnType("int");
+                    b.Property<string>("Difficulty")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
 
                     b.Property<string>("Text")
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<string>("Type")
-                        .HasColumnType("nvarchar(max)");
-
                     b.HasKey("Id");
-
-                    b.HasIndex("LevelTestId");
 
                     b.ToTable("Questions");
                 });
@@ -353,9 +410,6 @@ namespace DAL.Migrations
                     b.Property<string>("Level")
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<int>("LevelTestId")
-                        .HasColumnType("int");
-
                     b.Property<int>("Score")
                         .HasColumnType("int");
 
@@ -364,9 +418,35 @@ namespace DAL.Migrations
 
                     b.HasKey("Id");
 
-                    b.HasIndex("LevelTestId");
-
                     b.ToTable("Results");
+                });
+
+            modelBuilder.Entity("DAL.Entities.Review", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Comment")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("CourseName")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<double>("Rating")
+                        .HasColumnType("float");
+
+                    b.Property<string>("UserId")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("Reviews");
                 });
 
             modelBuilder.Entity("DAL.Entities.Schedule", b =>
@@ -405,20 +485,51 @@ namespace DAL.Migrations
                     b.Property<int>("CourseId")
                         .HasColumnType("int");
 
+                    b.Property<int?>("CourseScheduleId")
+                        .HasColumnType("int");
+
                     b.Property<int>("StudyType")
                         .HasColumnType("int");
 
                     b.Property<string>("TeacherId")
-                        .HasColumnType("nvarchar(max)");
+                        .HasColumnType("nvarchar(450)");
 
                     b.HasKey("Id");
 
                     b.HasIndex("CourseId");
 
+                    b.HasIndex("CourseScheduleId");
+
+                    b.HasIndex("TeacherId");
+
                     b.ToTable("StudyGroups");
                 });
 
-            modelBuilder.Entity("DAL.Entities.UserBonus", b =>
+            modelBuilder.Entity("DAL.Entities.Teacher", b =>
+                {
+                    b.Property<string>("Id")
+                        .HasColumnType("nvarchar(450)");
+
+                    b.Property<string>("EnglishLevel")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<bool>("IsNativeSpeaker")
+                        .HasColumnType("bit");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<int>("YearsOfExperience")
+                        .HasColumnType("int");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("Teachers");
+                });
+
+            modelBuilder.Entity("DAL.Entities.TeacherSchedule", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -426,26 +537,35 @@ namespace DAL.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
-                    b.Property<int>("Quntity")
+                    b.Property<DateOnly>("BusyDate")
+                        .HasColumnType("date");
+
+                    b.Property<TimeOnly>("BusyHour")
+                        .HasColumnType("time");
+
+                    b.Property<int?>("StudyGroupId")
                         .HasColumnType("int");
 
-                    b.Property<int>("Type")
-                        .HasColumnType("int");
-
-                    b.Property<string>("UserId")
+                    b.Property<string>("TeacherId")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasColumnType("nvarchar(450)");
 
                     b.HasKey("Id");
 
-                    b.ToTable("UserBonus");
+                    b.HasIndex("StudyGroupId");
+
+                    b.HasIndex("TeacherId");
+
+                    b.ToTable("TeacherSchedule");
                 });
 
             modelBuilder.Entity("DAL.Entities.Answer", b =>
                 {
                     b.HasOne("DAL.Entities.Question", "Question")
-                        .WithMany("Answers")
-                        .HasForeignKey("QuestionId");
+                        .WithMany("Answer")
+                        .HasForeignKey("QuestionId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
 
                     b.Navigation("Question");
                 });
@@ -459,6 +579,32 @@ namespace DAL.Migrations
                         .IsRequired();
 
                     b.Navigation("Lesson");
+                });
+
+            modelBuilder.Entity("DAL.Entities.CourseSchedule", b =>
+                {
+                    b.HasOne("DAL.Entities.Course", "Course")
+                        .WithMany("CourseSchedules")
+                        .HasForeignKey("CourseId");
+
+                    b.Navigation("Course");
+                });
+
+            modelBuilder.Entity("DAL.Entities.Enrollment", b =>
+                {
+                    b.HasOne("DAL.Entities.CourseSchedule", "CourseSchedule")
+                        .WithMany()
+                        .HasForeignKey("CourseScheduleId");
+
+                    b.HasOne("DAL.Entities.StudyGroup", "StudyGroup")
+                        .WithMany()
+                        .HasForeignKey("StudyGroupId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("CourseSchedule");
+
+                    b.Navigation("StudyGroup");
                 });
 
             modelBuilder.Entity("DAL.Entities.GroupStudent", b =>
@@ -508,8 +654,19 @@ namespace DAL.Migrations
             modelBuilder.Entity("DAL.Entities.Module", b =>
                 {
                     b.HasOne("DAL.Entities.Course", "Course")
-                        .WithMany("Moduls")
+                        .WithMany("Modules")
                         .HasForeignKey("CourseId");
+
+                    b.Navigation("Course");
+                });
+
+            modelBuilder.Entity("DAL.Entities.Payment", b =>
+                {
+                    b.HasOne("DAL.Entities.Course", "Course")
+                        .WithMany()
+                        .HasForeignKey("CourseId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
 
                     b.Navigation("Course");
                 });
@@ -523,28 +680,6 @@ namespace DAL.Migrations
                         .IsRequired();
 
                     b.Navigation("Lesson");
-                });
-
-            modelBuilder.Entity("DAL.Entities.Question", b =>
-                {
-                    b.HasOne("DAL.Entities.LevelTest", "LevelTest")
-                        .WithMany("Questions")
-                        .HasForeignKey("LevelTestId")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
-
-                    b.Navigation("LevelTest");
-                });
-
-            modelBuilder.Entity("DAL.Entities.Result", b =>
-                {
-                    b.HasOne("DAL.Entities.LevelTest", "LevelTest")
-                        .WithMany()
-                        .HasForeignKey("LevelTestId")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
-
-                    b.Navigation("LevelTest");
                 });
 
             modelBuilder.Entity("DAL.Entities.Schedule", b =>
@@ -561,29 +696,53 @@ namespace DAL.Migrations
             modelBuilder.Entity("DAL.Entities.StudyGroup", b =>
                 {
                     b.HasOne("DAL.Entities.Course", "Course")
-                        .WithMany("GroupCourses")
+                        .WithMany("StudyGroups")
                         .HasForeignKey("CourseId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
+                    b.HasOne("DAL.Entities.CourseSchedule", "CourseSchedule")
+                        .WithMany()
+                        .HasForeignKey("CourseScheduleId");
+
+                    b.HasOne("DAL.Entities.Teacher", null)
+                        .WithMany("StudyGroups")
+                        .HasForeignKey("TeacherId");
+
                     b.Navigation("Course");
+
+                    b.Navigation("CourseSchedule");
+                });
+
+            modelBuilder.Entity("DAL.Entities.TeacherSchedule", b =>
+                {
+                    b.HasOne("DAL.Entities.StudyGroup", "StudyGroup")
+                        .WithMany("TeacherSchedules")
+                        .HasForeignKey("StudyGroupId");
+
+                    b.HasOne("DAL.Entities.Teacher", "Teacher")
+                        .WithMany("TeacherSchedules")
+                        .HasForeignKey("TeacherId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("StudyGroup");
+
+                    b.Navigation("Teacher");
                 });
 
             modelBuilder.Entity("DAL.Entities.Course", b =>
                 {
-                    b.Navigation("GroupCourses");
+                    b.Navigation("CourseSchedules");
 
-                    b.Navigation("Moduls");
+                    b.Navigation("Modules");
+
+                    b.Navigation("StudyGroups");
                 });
 
             modelBuilder.Entity("DAL.Entities.Homework", b =>
                 {
                     b.Navigation("Submissions");
-                });
-
-            modelBuilder.Entity("DAL.Entities.LevelTest", b =>
-                {
-                    b.Navigation("Questions");
                 });
 
             modelBuilder.Entity("DAL.Entities.Module", b =>
@@ -593,7 +752,7 @@ namespace DAL.Migrations
 
             modelBuilder.Entity("DAL.Entities.Question", b =>
                 {
-                    b.Navigation("Answers");
+                    b.Navigation("Answer");
                 });
 
             modelBuilder.Entity("DAL.Entities.StudyGroup", b =>
@@ -603,6 +762,15 @@ namespace DAL.Migrations
                     b.Navigation("Schedules");
 
                     b.Navigation("Students");
+
+                    b.Navigation("TeacherSchedules");
+                });
+
+            modelBuilder.Entity("DAL.Entities.Teacher", b =>
+                {
+                    b.Navigation("StudyGroups");
+
+                    b.Navigation("TeacherSchedules");
                 });
 #pragma warning restore 612, 618
         }

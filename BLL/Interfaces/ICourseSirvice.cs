@@ -5,10 +5,13 @@ using System.Text;
 
 namespace BLL.Interfaces
 {
-    internal interface ICourseSirvice
+    public interface ICourseSirvice
     {
-        public Task<IEnumerable<CourseDto>> GetCoursesAsync();
-        Task EntryToCourse(int CourseId, string StudentId);
-        Task<PaymentResalt> CreatePaymentAsync(string StudentId, int StudyGroupId);
+         Task<int> CreatePayment(string studentId, int courseId);
+        Task EnrollGroupCourse(string studentId, int courseId, int courseScheduleId);
+        Task IndividulCourse(string studentId, int courseId, string teacherId, DateOnly date, TimeOnly hour);
+        Task<IEnumerable<TeacherResponceDto>> GetAvailableTeachersAsync(TeacherResponceDto filters);
+        Task<IEnumerable<CourseDto>> GetCoursesAsync();
+          Task<List<CourseScheduleDto>> GetCoursesScheduleAsync(int courseId);
     }
 }

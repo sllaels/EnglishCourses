@@ -20,7 +20,6 @@ namespace DAL.EF
         public DbSet<Homework> Homeworks { get; set; }
         public DbSet<HomeworkSubmission> HomeworkSubmissions { get; set; }
         public DbSet<Lesson> Lessons { get; set; }
-        public DbSet<LevelTest> LevelTests { get; set; }
         public DbSet<Module> Modules { get; set; }
         public DbSet<Payment> Payments { get; set; }
         public DbSet<Progress> Progreses { get; set; }
@@ -28,6 +27,9 @@ namespace DAL.EF
         public DbSet<Result> Results { get; set; }
         public DbSet<Schedule> Scheduls { get; set; }
         public DbSet<StudyGroup> StudyGroups { get; set; }
-        
+        public DbSet<Review> Reviews { get; set; }
+        public DbSet<Enrollment> Enrollments { get; set; }
+        public DbSet<Teacher> Teachers { get; set; }
+        public DbSet<CourseSchedule> CourseSchedules { get; set; }
     }
 }

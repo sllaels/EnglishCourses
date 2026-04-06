@@ -11,8 +11,8 @@ namespace BLL.DI
         public static IServiceCollection AddBllService(this IServiceCollection services, string connectionString)
         {
             services.AddDal(connectionString);
-            services.AddAutoMapper(AppDomain.CurrentDomain.GetAssemblies());
             services.AddScoped<ICourseSirvice,CourseService>();
+            services.AddScoped<IAdaptiveTestService, TestService>();
             return services;
         }
     }
